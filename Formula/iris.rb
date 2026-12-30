@@ -4,28 +4,28 @@
 class Iris < Formula
   desc "Compiled systems, AI/ML, and UI programming language (compiler, LSP, DAP, REPL)"
   homepage "https://github.com/Eclipse-Softworks/IRIS"
-  version "1.1.0-rc7"
+  version "1.1.0-rc8"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Eclipse-Softworks/IRIS/releases/download/v1.1.0-rc7/iris-v1.1.0-rc7-aarch64-apple-darwin.tar.gz"
-      sha256 "f4fe367132a87fed2ddd546099dc847ae2111e69c88e57e9c745ef71428fd089"
+      url "https://github.com/Eclipse-Softworks/IRIS/releases/download/v1.1.0-rc8/iris-v1.1.0-rc8-aarch64-apple-darwin.tar.gz"
+      sha256 "4c319e8f0a956d61bd434e7533e41b108584613ca264b11084188ee82afe47d7"
     end
     on_intel do
-      url "https://github.com/Eclipse-Softworks/IRIS/releases/download/v1.1.0-rc7/iris-v1.1.0-rc7-x86_64-apple-darwin.tar.gz"
-      sha256 "bda1d6f4bab8522e611c7b8688ecd9b67b26ec510b013358bf09eebe8412c00f"
+      url "https://github.com/Eclipse-Softworks/IRIS/releases/download/v1.1.0-rc8/iris-v1.1.0-rc8-x86_64-apple-darwin.tar.gz"
+      sha256 "d91969a5dee0bbdb8d1cf060d99058a416609abdaf7a352098bc8aa105ce9098"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Eclipse-Softworks/IRIS/releases/download/v1.1.0-rc7/iris-v1.1.0-rc7-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a799dc395e6e1cb5b860c923d3b5226a896ff398fbce2300e908352a436c170b"
+      url "https://github.com/Eclipse-Softworks/IRIS/releases/download/v1.1.0-rc8/iris-v1.1.0-rc8-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fb32095b03e620f29b1a43c18e7333b31b4de70cca6d29b5e65d8c829e787fc2"
     end
     on_intel do
-      url "https://github.com/Eclipse-Softworks/IRIS/releases/download/v1.1.0-rc7/iris-v1.1.0-rc7-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "852cd7c7525d721ecab39a537cc4ee50dbbee354c43ab916352a978aa60bbd84"
+      url "https://github.com/Eclipse-Softworks/IRIS/releases/download/v1.1.0-rc8/iris-v1.1.0-rc8-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f917ce5de7ff341de4e3b98a128bbcfaf4b5d416d18c39f895f86c000c97f026"
     end
   end
 
